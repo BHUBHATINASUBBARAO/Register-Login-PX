@@ -1,0 +1,40 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glassmorphism Auth Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="registerForm">
+    <h2>Create Account</h2>
+    <input type="text" id="regName" placeholder="Name" />
+    <input type="email" id="regEmail" placeholder="Email" />
+    <select id="regCountry">
+      <option value="">Select Country</option>
+      <option value="India">India</option>
+      <option value="USA">USA</option>
+      <option value="UK">UK</option>
+    </select>
+    <input type="tel" id="regPhone" placeholder="Phone Number" />
+    <input type="password" id="regPassword" placeholder="New Password" />
+    <div class="checkbox">
+      <input type="checkbox" id="regPolicy" />
+      <label for="regPolicy">I agree to the Privacy Policy</label>
+    </div>
+    <button>Create Account</button>
+    <div class="toggle" onclick="toggleForms()">Already have an account? Login</div>
+  </div>
+
+  <div class="container hidden" id="loginForm">
+    <h2>Login</h2>
+    <input type="text" id="loginUser" placeholder="Username or Email" />
+    <input type="password" id="loginPassword" placeholder="Password" />
+    <button>Login</button>
+    <div class="toggle" onclick="toggleForms()">Don't have an account? Sign Up</div>
+  </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
